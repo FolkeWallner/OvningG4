@@ -1,4 +1,4 @@
-1;Hundra år av ensamhet;Gabriel García Márquez
+1;Hundra år av ensamhet;Gabriel García Márquez;1337
 2;Där kräftorna sjunger;Delia Owens
 3;En man som heter Ove;Fredrik Backman
 4;Stäppvargen;Hermann Hesse
