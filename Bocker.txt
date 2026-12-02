@@ -1,0 +1,20 @@
+1;Hundra år av ensamhet;Gabriel García Márquez
+2;Där kräftorna sjunger;Delia Owens
+3;En man som heter Ove;Fredrik Backman
+4;Stäppvargen;Hermann Hesse
+5;Boktjuven;Markus Zusak
+6;Pojken i randig pyjamas;John Boyne
+7;Alkemisten;Paulo Coelho
+8;Shantaram;Gregory David Roberts
+9;Flickan som lekte med elden;Stieg Larsson
+10;Låt den rätte komma in;John Ajvide Lindqvist
+11;Livet efter dig;Jojo Moyes
+12;1984;George Orwell
+13;Flugornas herre;William Golding
+14;Kejsaren av Portugallien;Selma Lagerlöf
+15;En halv gul sol;Chimamanda Ngozi Adichie
+16;Den hemliga historien;Donna Tartt
+17;Sapiens;Yuval Noah Harari
+18;Förvandlingen;Franz Kafka
+19;Min fantastiska väninna;Elena Ferrante
+20;Populärmusik från Vittula;Mikael Niemi
